@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://nuonstudio.github.io/nterm/?lang=zh">官网</a> ·
+  <a href="https://nuonstudio.pages.dev/nterm/?lang=zh">官网</a> ·
   <a href="https://github.com/NuonStudio/nTerm/releases">下载</a> ·
-  <a href="https://nuonstudio.github.io/nterm/?lang=zh#install">安装说明</a> ·
+  <a href="https://nuonstudio.pages.dev/nterm/?lang=zh#install">安装说明</a> ·
   <a href="./README.md">English</a>
 </p>
 
@@ -41,12 +41,12 @@ Apple M2 · 16 GiB · macOS 27.0.1 · 3840 × 2160 px (2×) · 60 Hz · zsh · h
 | UTF-8 中文日志 | **34.34 MiB/s** | 3.79 MiB/s | +807.2% |
 | ANSI 彩色日志 | **37.28 MiB/s** | 8.72 MiB/s | +327.6% |
 
-这里展示 UTF-8 中文日志和 ANSI 彩色日志两项。每项 6 MiB，共 65,536 行。从首次写入计时，到终端返回正确的最终光标位置为止。数值越高，输出越快。提速幅度以 iTerm2 为基准，用未取整的 6 轮中位数计算。[测试方法与实测数据](https://nuonstudio.github.io/nterm/?lang=zh#performance)
+这里展示 UTF-8 中文日志和 ANSI 彩色日志两项。每项 6 MiB，共 65,536 行。从首次写入计时，到终端返回正确的最终光标位置为止。数值越高，输出越快。提速幅度以 iTerm2 为基准，用未取整的 6 轮中位数计算。[测试方法与实测数据](https://nuonstudio.pages.dev/nterm/?lang=zh#performance)
 
 ---
 
 <h3 align="center">
-  <a href="https://nuonstudio.github.io/support/?lang=zh"><img src="./assets/support.svg" width="23" height="23" align="texttop" alt="" /> 支持 nTerm</a>
+  <a href="https://nuonstudio.pages.dev/support/?lang=zh"><img src="./assets/support.svg" width="23" height="23" align="texttop" alt="" /> 支持 nTerm</a>
 </h3>
 
 <p align="center">如果 nTerm 对你有帮助，欢迎请我们喝杯咖啡。</p>
